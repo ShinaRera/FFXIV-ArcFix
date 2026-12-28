@@ -1,0 +1,15 @@
+# Local build products and diagnostics
+.vs/
+.vscode/
+bin/
+obj/
+*.exe
+*.dll
+*.obj
+*.pdb
+*.ilk
+*.lnk
+*.log
+*.zip
+pending.txt
+Thumbs.db

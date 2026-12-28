@@ -1,0 +1,44 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        Title="FFXIV ArcFix" Width="564" SizeToContent="Height" WindowStartupLocation="CenterScreen"
+        ResizeMode="CanMinimize" Background="#F7F8FC" Foreground="#18233F"
+        FontFamily="Segoe UI, Microsoft YaHei UI" FontSize="14" UseLayoutRounding="True">
+    <Window.Resources>
+        <Style TargetType="Button">
+            <Setter Property="Padding" Value="16,8"/>
+            <Setter Property="MinHeight" Value="38"/>
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="BorderBrush" Value="#CAD3E7"/>
+            <Setter Property="Foreground" Value="#233357"/>
+            <Setter Property="Cursor" Value="Hand"/>
+        </Style>
+        <Style TargetType="TextBox">
+            <Setter Property="Padding" Value="9,6"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+            <Setter Property="BorderBrush" Value="#CAD3E7"/>
+            <Setter Property="Margin" Value="0,0,8,0"/>
+            <Setter Property="FontSize" Value="13"/>
+        </Style>
+    </Window.Resources>
+    <StackPanel Margin="28,24,28,26">
+        <TextBlock Text="FFXIV ArcFix" FontWeight="SemiBold" FontSize="26"/>
+        <TextBlock Name="Hint" Foreground="#475875" TextWrapping="Wrap" Margin="0,6,0,22"/>
+        <TextBlock Name="GameTitle" FontWeight="SemiBold" Margin="0,0,0,6"/>
+        <DockPanel>
+            <Button Name="PickGame" DockPanel.Dock="Right"/>
+            <TextBox Name="Game" AutomationProperties.Name="ffxiv_dx11.exe"/>
+        </DockPanel>
+        <TextBlock Name="LauncherTitle" FontWeight="SemiBold" Margin="0,16,0,6"/>
+        <DockPanel>
+            <Button Name="PickLauncher" DockPanel.Dock="Right"/>
+            <TextBox Name="Launcher" AutomationProperties.Name="XIVLauncher"/>
+        </DockPanel>
+        <Border Background="#E8EEFA" CornerRadius="6" Padding="12,10" Margin="0,20,0,22">
+            <TextBlock Name="Notice" Foreground="#284274" TextWrapping="Wrap" FontSize="13"/>
+        </Border>
+        <DockPanel>
+            <Button Name="Recover" DockPanel.Dock="Left"/>
+            <Button Name="Create" HorizontalAlignment="Right" Background="#2549B9" Foreground="White"
+                    BorderBrush="#2549B9" FontWeight="SemiBold" IsDefault="True"/>
+        </DockPanel>
+    </StackPanel>
+</Window>
